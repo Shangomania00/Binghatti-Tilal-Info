@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <title>Tilal Binghatti | Binghatti’s First Villa Community | Invest in Ahre</title>
+  <!-- Google Fonts & Smooth Scroll -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #0c0b13;
+      color: #eef2ff;
+      line-height: 1.4;
+      scroll-behavior: smooth;
+    }
+
+    /* premium gradient accents */
+    .gold-text {
+      background: linear-gradient(135deg, #e9c47e, #c9a23d);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      font-weight: 600;
+    }
+
+    .glass-card {
+      background: rgba(20, 22, 32, 0.75);
+      backdrop-filter: blur(12px);
+      border-radius: 2rem;
+      border: 1px solid rgba(233, 196, 126, 0.25);
+      box-shadow: 0 20px 35px -12px rgba(0, 0, 0, 0.5);
+    }
+
+    .btn-gold {
+      background: linear-gradient(95deg, #e9c47e, #c9a23d);
+      border: none;
+      color: #0c0b13;
+      font-weight: 700;
+      padding: 0.9rem 2rem;
+      border-radius: 3rem;
+      transition: all 0.25s ease;
+      box-shadow: 0 8px 18px rgba(201, 162, 61, 0.3);
+      cursor: pointer;
+      font-size: 1rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .btn-gold:hover {
+      transform: translateY(-3px);
+      background: linear-gradient(95deg, #f5d48f, #dbb245);
+      box-shadow: 0 12px 22px rgba(201, 162, 61, 0.5);
+    }
+
+    .btn-outline-light {
+      background: transparent;
+      border: 1.5px solid rgba(233, 196, 126, 0.7);
+      color: #e9c47e;
+      border-radius: 3rem;
+      padding: 0.7rem 1.6rem;
+      font-weight: 600;
+      transition: all 0.2s;
+      cursor: pointer;
+    }
+
+    .btn-outline-light:hover {
+      background: rgba(233, 196, 126, 0.1);
+      border-color: #e9c47e;
+    }
+
+    /* hero section */
+    .hero {
+      background: radial-gradient(circle at 80% 20%, #1e1a2f, #05040b);
+      padding: 3rem 1.5rem 5rem 1.5rem;
+      border-bottom: 1px solid rgba(233, 196, 126, 0.2);
+    }
+
+    .badge {
+      background: rgba(233, 196, 126, 0.15);
+      backdrop-filter: blur(4px);
+      border-radius: 40px;
+      padding: 0.3rem 1rem;
+      font-size: 0.75rem;
+      font-weight: 500;
+      letter-spacing: 0.5px;
+      width: fit-content;
+      border: 0.5px solid rgba(233, 196, 126, 0.4);
+    }
+
+    .price-highlight {
+      font-size: 2.8rem;
+      font-weight: 800;
+      letter-spacing: -1px;
+      line-height: 1.1;
+    }
+
+    /* grid features */
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1.5rem;
+      margin: 2rem 0;
+    }
+
+    .feature-card {
+      background: rgba(255, 255, 255, 0.04);
+      border-radius: 1.6rem;
+      padding: 1.3rem 1rem;
+      transition: all 0.2s;
+      border: 1px solid rgba(255,255,240,0.05);
+    }
+
+    .feature-card i {
+      font-size: 1.8rem;
+      color: #e9c47e;
+      margin-bottom: 0.8rem;
+    }
+
+    /* form / lead section */
+    .lead-section {
+      background: linear-gradient(120deg, #11101a, #0a0912);
+      border-radius: 2rem;
+      padding: 2rem;
+      margin-top: 2rem;
+    }
+
+    input, textarea {
+      width: 100%;
+      background: rgba(255, 255, 255, 0.07);
+      border: 1px solid rgba(233, 196, 126, 0.3);
+      border-radius: 2rem;
+      padding: 0.9rem 1.2rem;
+      color: white;
+      font-family: 'Inter', sans-serif;
+      outline: none;
+      transition: 0.2s;
+    }
+
+    input:focus, textarea:focus {
+      border-color: #e9c47e;
+      background: rgba(255,255,255,0.12);
+    }
+
+    .script-voice {
+      background: #12101c;
+      border-left: 5px solid #e9c47e;
+      border-radius: 1.2rem;
+      padding: 1.5rem;
+      font-style: italic;
+      font-weight: 400;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.3);
+    }
+
+    footer {
+      font-size: 0.75rem;
+      text-align: center;
+      padding: 2rem;
+      border-top: 1px solid rgba(233, 196, 126, 0.15);
+      color: #8e8a9e;
+    }
+
+    @media (max-width: 700px) {
+      .price-highlight {
+        font-size: 2rem;
+      }
+      .hero {
+        padding: 2rem 1rem 3rem 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="hero">
+    <div class="badge" style="margin-bottom: 1rem;">✨ FIRST-EVER VILLA COLLECTION BY BINGHATTI</div>
+    <div style="max-width: 1100px; margin: 0 auto;">
+      <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 2rem;">
+        <div style="flex: 1;">
+          <h1 style="font-size: clamp(2rem, 6vw, 3.4rem); font-weight: 700; line-height: 1.2;">Tilal Binghatti<br><span class="gold-text">Where Iconic Architecture Meets Private Lagoon Living</span></h1>
+          <p style="font-size: 1.1rem; margin: 1.2rem 0 0.8rem; opacity: 0.9;">Binghatti — the force behind Bugatti Residences & Mercedes-Benz Places — now unveils its <strong>first villa masterpiece</strong> in Dubailand. Phase 1 is officially live via <strong class="gold-text">Invest in Ahre</strong>.</p>
+          <div style="display: flex; flex-wrap: wrap; gap: 1rem; margin: 1.8rem 0 1rem;">
+            <div><span class="price-highlight">AED 4.2M</span> <span style="font-size: 0.9rem;">starting price</span></div>
+            <div style="width: 1px; background: rgba(233,196,126,0.3); margin: 0 0.5rem;"></div>
+            <div><i class="fas fa-key"></i> 60/40 payment plan</div>
+            <div><i class="far fa-calendar-alt"></i> Handover Q4 2028 – Q1 2029</div>
+          </div>
+          <div style="display: flex; gap: 1rem; flex-wrap: wrap; margin-top: 0.5rem;">
+            <button class="btn-gold" id="scrollToLeadBtn"><i class="fas fa-file-invoice-dollar"></i> Get Phase 1 Price List</button>
+            <button class="btn-outline-light" id="scrollToScriptBtn"><i class="fas fa-head-side-vr"></i> Listen to the VO Script</button>
+          </div>
+        </div>
+        <div style="flex: 0.8; min-width: 240px; background: rgba(0,0,0,0.3); border-radius: 2rem; padding: 1rem; text-align: center; border: 1px solid rgba(233,196,126,0.3);">
+          <i class="fas fa-building" style="font-size: 3rem; color: #e9c47e;"></i>
+          <p style="font-weight: 600; margin: 0.5rem 0 0;">Invest in Ahre<br><span style="font-size: 0.8rem;">exclusive lead management</span></p>
+          <hr style="border-color: rgba(233,196,126,0.2); margin: 0.8rem 0;">
+          <p style="font-size: 0.8rem;"><i class="fas fa-database"></i> 1 data type: leads · premium off-plan access</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div style="max-width: 1200px; margin: 0 auto; padding: 2rem 1.5rem 2rem 1.5rem;">
+    
+    <!-- Amenities & key elements -->
+    <div style="display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; margin-bottom: 1rem;">
+      <h2 class="gold-text" style="font-weight: 600; font-size: 1.8rem;"><i class="fas fa-gem"></i> Key Premium Elements</h2>
+      <span class="badge">limited phase 1 inventory</span>
+    </div>
+    
+    <div class="feature-grid">
+      <div class="feature-card"><i class="fas fa-elevator"></i><h3>Private Elevators</h3><p>Standard in Phase 1 villas — redefine privacy & ease.</p></div>
+      <div class="feature-card"><i class="fas fa-robot"></i><h3>Smart Home Integration</h3><p>Climate, security, lighting at your fingertips.</p></div>
+      <div class="feature-card"><i class="fas fa-water"></i><h3>Swimmable Lagoons</h3><p>Man-made beaches + water promenades inspired by coastal retreats.</p></div>
+      <div class="feature-card"><i class="fas fa-tree"></i><h3>40% Greenery</h3><p>Lush landscapes, parks, and resort-style ambiance.</p></div>
+      <div class="feature-card"><i class="fas fa-ruler-combined"></i><h3>Double-Height Ceilings</h3><p>Grand volumes & natural light.</p></div>
+      <div class="feature-card"><i class="fas fa-chart-line"></i><h3>15-25% Expected Appreciation</h3><p>Launch-phase pricing + Binghatti’s on-time delivery legacy.</p></div>
+    </div>
+
+    <!-- LOCATION + INVESTOR HIGHLIGHTS -->
+    <div style="display: flex; flex-wrap: wrap; gap: 2rem; margin: 2.5rem 0 2rem;">
+      <div style="flex: 1; background: rgba(255,255,245,0.02); border-radius: 1.5rem; padding: 1.5rem;">
+        <i class="fas fa-map-pin gold-text" style="font-size: 1.7rem;"></i>
+        <h3 style="margin: 0.5rem 0 1rem;">Strategic location</h3>
+        <p>2-3 min to Emirates Road, 18-20 min to Downtown Dubai & DXB Airport. Direct proximity to Dubai Silicon Oasis & Academic City — driving consistent rental demand.</p>
+        <p class="gold-text" style="margin-top: 1rem;"><i class="fas fa-percent"></i> Expected gross yield: 6-8%</p>
+      </div>
+      <div style="flex: 1; background: rgba(255,255,245,0.02); border-radius: 1.5rem; padding: 1.5rem;">
+        <i class="fas fa-hand-holding-usd gold-text" style="font-size: 1.7rem;"></i>
+        <h3 style="margin: 0.5rem 0 1rem;">Investor’s edge</h3>
+        <p><strong>100% on-time delivery record</strong> (Binghatti has ZERO delayed projects since 2008). Freehold for all nationalities, Golden Visa eligible units.</p>
+        <p><span class="gold-text">Phase 1 corner units from AED 4.5M</span> · 5-bed villas from AED 7M+ (next phases).</p>
+      </div>
+    </div>
+
+    <!-- Voice Script 45 sec - fancy block -->
+    <div id="voiceScriptBlock" style="margin: 2rem 0 2rem;">
+      <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 0.8rem;">
+        <i class="fas fa-microphone-alt gold-text" style="font-size: 1.6rem;"></i>
+        <h2 class="gold-text" style="font-size: 1.6rem;">🎙️ 45‑second voice script</h2>
+        <span class="badge">amazing cinematic vibe</span>
+      </div>
+      <div class="script-voice">
+        <p style="font-weight: 500; font-size: 1rem; line-height: 1.5; letter-spacing: -0.2px;">
+        <i class="fas fa-play-circle" style="margin-right: 8px; color: #e9c47e;"></i> 
+        "For the first time ever… Binghatti — the name behind Bugatti Residences and Mercedes-Benz Places — is building villas.<br>
+        Not apartments. Not penthouses. <strong>Villas.</strong><br><br>
+        Welcome to <span class="gold-text">Tilal Binghatti</span>. Starting at just <strong>4.2 million AED</strong>.<br>
+        Phase one gives you private elevators. Double-height ceilings. Smart home technology.<br>
+        And outside? Swimmable lagoons. Man-made beaches. Water promenades.<br>
+        Forty percent of this community is greenery.<br><br>
+        Handover is late 2028. Sixty-forty payment plan.<br>
+        This is Binghatti's first villa launch — and phase one will not last.<br>
+        <strong>Invest in Ahre</strong> has the units. Message now for the price list."
+        </p>
+        <div style="border-top: 1px dashed rgba(233,196,126,0.3); margin-top: 1rem; padding-top: 0.8rem; font-size: 0.8rem; display: flex; gap: 1rem; flex-wrap: wrap;">
+          <span><i class="far fa-clock"></i> ~45 seconds · confident & urgent</span>
+          <span><i class="fas fa-chart-simple"></i> lead generation ready</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Short UGC scripts - minimal 3 variants -->
+    <div style="margin: 2.5rem 0 1rem;">
+      <h3 class="gold-text" style="font-size: 1.4rem;"><i class="fab fa-tiktok"></i> UGC micro-scripts (reels / shorts)</h3>
+      <div style="display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 1rem;">
+        <div style="flex:1; background: #13111c; border-radius: 1rem; padding: 1rem;"><i class="fas fa-stopwatch"></i> <strong>15 sec – price hook</strong><br>“Tilal Binghatti. 4.2M AED starting price. Binghatti’s first villa community. Private elevators. Lagoons. Smart home. Invest in Ahre. Phase 1 available now.”</div>
+        <div style="flex:1; background: #13111c; border-radius: 1rem; padding: 1rem;"><i class="fas fa-chart-line"></i> <strong>10 sec – ultra short</strong><br>“Tilal Binghatti. 4.2M. Private elevators. Lagoons. Invest in Ahre. Phase 1. Link in bio.”</div>
+        <div style="flex:1; background: #13111c; border-radius: 1rem; padding: 1rem;"><i class="fas fa-shield-alt"></i> <strong>20 sec – trust + scarcity</strong><br>“Binghatti’s first villas. Tilal Binghatti. 4.2M AED. Zero delayed projects. Swimmable lagoons. Smart home. Invest in Ahre. Limited Phase 1 units. Send TILAL for details.”</div>
+      </div>
+    </div>
+
+    <!-- LEAD FORM + CALL TO ACTION -->
+    <div class="lead-section" id="leadSection">
+      <div style="text-align: center; margin-bottom: 1.5rem;">
+        <i class="fas fa-envelope-open-text gold-text" style="font-size: 2rem;"></i>
+        <h2 style="font-size: 1.9rem;">Secure exclusive Phase 1 access</h2>
+        <p style="opacity: 0.8;">Get the <strong>official price list, floor plans & 60/40 payment schedule</strong>. Tilal Binghatti leads managed by Invest in Ahre.</p>
+      </div>
+      <form id="leadForm" action="#" method="post">
+        <div style="display: flex; flex-wrap: wrap; gap: 1rem;">
+          <div style="flex:1;">
+            <input type="text" placeholder="Full name *" id="fullName" required>
+          </div>
+          <div style="flex:1;">
+            <input type="email" placeholder="Email address *" id="email" required>
+          </div>
+          <div style="flex:1;">
+            <input type="tel" placeholder="Phone / WhatsApp *" id="phone" required>
+          </div>
+        </div>
+        <div style="margin-top: 1rem;">
+          <textarea rows="2" placeholder="Prefer 4BR mid-unit, corner, or 5BR? (optional)"></textarea>
+        </div>
+        <div style="margin-top: 1.5rem; display: flex; justify-content: center;">
+          <button type="submit" class="btn-gold" style="padding: 0.9rem 2.5rem;"><i class="fas fa-download"></i> Request Price List & leads</button>
+        </div>
+        <p style="font-size: 0.7rem; text-align: center; margin-top: 1rem; opacity: 0.5;"><i class="fas fa-lock"></i> Invest in Ahre manages 1 data type (leads). Your info is secure & only used for Tilal Binghatti updates.</p>
+      </form>
+      <div id="formSuccessMsg" style="text-align: center; margin-top: 1rem; font-weight: 500; color: #e9c47e; display: none;">✓ Thank you! Our team will share Phase 1 price list & payment plan within 2 hours.</div>
+    </div>
+
+    <!-- additional premium note: golden visa, developer legacy -->
+    <div style="display: flex; justify-content: space-between; flex-wrap: wrap; gap: 1rem; margin: 2rem 0 1rem; font-size: 0.85rem; background: #0e0d16; border-radius: 1.8rem; padding: 1rem 1.5rem;">
+      <span><i class="fas fa-passport gold-text"></i> UAE Golden Visa eligible</span>
+      <span><i class="fas fa-building gold-text"></i> Binghatti: 0 delayed projects since 2008</span>
+      <span><i class="fas fa-water gold-text"></i> Resort living: man-made beaches + lagoons</span>
+      <span><i class="fas fa-chart-simple gold-text"></i> Phase 1 capital appreciation forecast: +15-25% by handover</span>
+    </div>
+
+    <footer>
+      <p>© 2026 Invest in Ahre — premium off-plan intelligence. Tilal Binghatti materials for lead generation purpose only.<br>Prices and availability subject to change. E&OE.</p>
+    </footer>
+  </div>
+
+  <script>
+    // smooth scroll to lead section (price list)
+    const leadBtn = document.getElementById('scrollToLeadBtn');
+    const leadSection = document.getElementById('leadSection');
+    if (leadBtn && leadSection) {
+      leadBtn.addEventListener('click', (e) => {
+        e.preventDefault();
+        leadSection.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      });
+    }
+    // scroll to voice script block
+    const scriptBtn = document.getElementById('scrollToScriptBtn');
+    const scriptBlock = document.getElementById('voiceScriptBlock');
+    if (scriptBtn && scriptBlock) {
+      scriptBtn.addEventListener('click', (e) => {
+        e.preventDefault();
+        scriptBlock.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+    }
+
+    // simple lead form handler (demo, no actual backend but shows lead capture experience)
+    const form = document.getElementById('leadForm');
+    const successMsg = document.getElementById('formSuccessMsg');
+    form.addEventListener('submit', function(e) {
+      e.preventDefault();
+      const name = document.getElementById('fullName').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const phone = document.getElementById('phone').value.trim();
+      if (!name || !email || !phone) {
+        alert('Please fill name, email and phone to get Phase 1 price list.');
+        return;
+      }
+      // Simulate lead capture — "Invest in Ahre manages leads data type"
+      console.log(`Lead captured: ${name}, ${email}, ${phone} | Tilal Binghatti inquiry`);
+      successMsg.style.display = 'block';
+      form.reset();
+      // hide success message after 5 sec and optionally reset
+      setTimeout(() => {
+        successMsg.style.display = 'none';
+      }, 5000);
+    });
+  </script>
+</body>
+</html>
